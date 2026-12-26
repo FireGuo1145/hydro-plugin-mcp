@@ -1,0 +1,10 @@
+{
+  "name": "@hydrooj/plugin-mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol (MCP) server plugin for Hydro v5.0.7 with configurable Authorization tokens for querying contest results, submissions, and last AC records",
+  "main": "index.ts",
+  "license": "MIT",
+  "peerDependencies": {
+    "hydrooj": "^5.0.0"
+  }
+}

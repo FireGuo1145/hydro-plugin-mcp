@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "esModuleInterop": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "strict": false,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "baseUrl": ".",
+    "paths": {
+      "hydrooj": ["../hydro-source/packages/hydrooj/src/plugin-api.ts"],
+      "hydrooj/*": ["../hydro-source/packages/hydrooj/src/*"]
+    }
+  },
+  "include": [
+    "index.ts",
+    "lib/**/*.ts"
+  ]
+}
